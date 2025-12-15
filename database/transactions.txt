@@ -1,0 +1,15 @@
+2025-12-01,Income,Salary,7500000,Monthly Salary
+2025-12-02,Expense,Food,50000,Lunch with friends
+2025-12-03,Expense,Transport,12000,Bus fare
+2025-12-03,Expense,Shopping,150000,New shirt
+2025-12-05,Income,Freelance,2000000,Project payment
+2025-12-06,Expense,Food,80000,Dinner at restaurant
+2025-12-07,Expense,Bills,300000,Electricity bill
+2025-12-08,Expense,Entertainment,60000,Movie tickets
+2025-12-09,Expense,Health,250000,Doctor visit
+2025-12-10,Expense,Food,40000,Groceries
+2025-12-11,Expense,Transport,8000,Cab ride
+2025-12-12,Expense,Shopping,70000,Books
+2025-12-13,Expense,Food,60000,Cafe
+2025-12-14,Expense,Entertainment,100000,Concert tickets
+2025-12-15,Expense,Other,50000,Gift for a friend
